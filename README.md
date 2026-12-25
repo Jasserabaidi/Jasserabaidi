@@ -23,7 +23,7 @@
 I build **backend systems, microservices and full-stack applications**, and I connect them with **AI that runs on a company's own data**: ontologies, retrieval-augmented generation (RAG) and local language models.
 
 - **Education:** Computer Engineering at ESPRIT (graduation: 30 December 2026) and Master's-level Computer Science modules at Philipps-Universität Marburg
-- **Certifications:** AWS Cloud, CCNA, Hashgraph
+- **Certifications:** AWS Academy Graduate – Cloud Foundations, CCNA, Hashgraph
 - **Location:** North Rhine-Westphalia (NRW), Germany
 - **Looking for:** a software engineering role in Germany (backend, full stack or applied AI)
 - **CV:** [English](https://abaidijasser.vercel.app/Jasser-Abaidi-CV-EN.pdf) · [Deutsch](https://abaidijasser.vercel.app/Jasser-Abaidi-CV-DE.pdf)
