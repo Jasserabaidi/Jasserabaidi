@@ -32,7 +32,7 @@ I build **backend systems, microservices and full-stack applications**, and I co
 
 ## Featured project: AXIOM Pricing
 
-A pricing intelligence platform for B2B companies, built at Nious Technologies (September to December 2026) as my final-year project. It checks sales data, shows where margin is lost, groups customers and answers questions about the data.
+A pricing intelligence platform for B2B companies, built at Nious Technologies (March to December 2026) as my final-year project. It checks sales data, shows where margin is lost, groups customers and answers questions about the data.
 
 ```mermaid
 flowchart LR
